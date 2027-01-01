@@ -431,6 +431,7 @@ If any of my plugins have helped you build something awesome, consider:
 - 🐛 Reporting issues or suggesting features
 - 🤝 Contributing to the projects
 - ☕ [Buy me a coffee](https://www.buymeacoffee.com/ludufre)
+- 💙 [Support me on Ko-fi](https://ko-fi.com/ludufre)
 
 If you enjoy my open-source projects and would like to support my work, you can also make a voluntary contribution:
 
@@ -443,6 +444,7 @@ Thank you for supporting independent open-source development!
 <br>
 
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/ludufre)
+<a href="https://ko-fi.com/ludufre"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="37" alt="Ko-fi"></a>
 
 <div> 
  <img src="https://komarev.com/ghpvc/?username=ludufre&color=green" alt="visitas" /> 
